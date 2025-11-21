@@ -43,7 +43,7 @@ A comprehensive PyTorch implementation of U-Net and its variants for medical ima
 
 ```bash
 # Clone the repository
-git clone https://github.com/jajinkya211/medical-image-segmentation.git
+git clone https://github.com/jajinkya211/Medical-Image-Segmentation-for-Organ.git
 cd medical-image-segmentation
 
 # Create virtual environment
