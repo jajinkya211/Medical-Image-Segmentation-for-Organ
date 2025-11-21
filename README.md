@@ -43,7 +43,7 @@ A comprehensive PyTorch implementation of U-Net and its variants for medical ima
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/medical-image-segmentation.git
+git clone https://github.com/jajinkya211/medical-image-segmentation.git
 cd medical-image-segmentation
 
 # Create virtual environment
@@ -302,9 +302,9 @@ If you use this code in your research, please cite:
 ```bibtex
 @software{medical_segmentation,
   title={Medical Image Segmentation with U-Net},
-  author={Your Name},
+  author={Ajinkya Jadhav},
   year={2024},
-  url={https://github.com/yourusername/medical-image-segmentation}
+  url={https://github.com/jajinkya211/medical-image-segmentation}
 }
 ```
 
@@ -320,4 +320,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## Contact
 
-For questions or issues, please open an issue on GitHub or contact [your.email@example.com](mailto:your.email@example.com).
+For questions or issues, please open an issue on GitHub or contact [mail](mailto:asjadhav@ucsd.edu).
